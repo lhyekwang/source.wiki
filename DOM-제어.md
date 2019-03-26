@@ -19,6 +19,7 @@
 
 ## 바꿀때 
 **element.**
+
     innerHTML = content
     attribute =value
     style.property = style
@@ -26,6 +27,7 @@
  
 ## 새로 만들거나 지울때
 **document.**
+
     createElement
     removeChild
     appendChild

@@ -4,10 +4,11 @@
 
 **origin으로**
 ````
-git —init 로컬레파지토리에 설정
-git clone ADDRESS 기존저장소에서 가져옴
-git config username "USERNAME" (-global을 붙이는경우는 전체 깃에 공통네임을 쓸때
-git config e-mail "emaeil@agneaf.com" (-global을 붙이는경우는 전체 깃에 공통네임을 쓸때
+git —init //로컬레파지토리에 설정
+git clone ADDRESS //기존저장소에서 가져옴
+git config username "USERNAME" //-global을 붙이는경우는 전체 깃에 공통네임을 쓸때
+git config e-mail "emaeil@agneaf.com" // -global을 붙이는경우는 전체 깃에 공통네임을 쓸때
+git config --list // 현재 설정상태확인
 ````  
 
 **새로만들어셋팅**

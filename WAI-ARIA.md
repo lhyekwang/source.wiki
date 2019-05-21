@@ -8,3 +8,23 @@ WAI-ARIA 가 제공하고 있는것들
 - 라이브로 데이타를 받는영역에 대한 설명과 라이브중단을 알리는 알럿창제공
 - 드래그앤드롭을 설명 가능
 위의 각객체 및 이벤트에 대한 키보드 탐색기능을 제공함.
+
+EXAMPLE 1
+<li role="menuitem">Open file…</li>
+
+EXAMPLE 2
+<li role="menuitemcheckbox" aria-checked="true">Sort by Last Modified</li>
+
+EXAMPLE 3
+[aria-checked="true"] { font-weight: bold; }
+[aria-checked="true"]::before { background-image: url(checked.gif); }
+
+EXAMPLE 4
+<li role="menuitemcheckbox" aria-checked="true">
+  <img src="checked.gif" role="presentation" alt="">
+  <!-- note: additional scripts required to toggle image source -->
+  Sort by Last Modified
+</li>
+
+
+
